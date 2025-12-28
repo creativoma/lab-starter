@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.0.2] - 2025-12-28
+
+### Added
+
+- CLAUDE.md for Claude Code AI assistant guidance
+
 ## [0.0.1] - 2025-12-25
 
 ### Added
@@ -53,5 +59,3 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Tweakpane 4.0.5
 - ESLint 9.39.2
 - Prettier 3.7.4
-
-[0.0.1]: https://github.com/yourusername/lab-starter/releases/tag/v0.0.1
